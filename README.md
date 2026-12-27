@@ -26,4 +26,4 @@ After that, it opens normally and updates itself.
 
 In Settings, under Backups, choose **Download my backup**. Install the app on the new computer and choose **I have a backup from another computer**. The same file works on Mac and Windows.
 
-Made by George Dairo. Questions: grsquery@gmail.com. It isn't linked to any university, Anthropic or Google.
+Questions: grsquery@gmail.com. It isn't linked to any university, Anthropic or Google.
