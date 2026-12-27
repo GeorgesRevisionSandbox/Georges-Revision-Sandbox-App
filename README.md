@@ -77,7 +77,7 @@ All your flashcards live here, sorted into the same categories as your lectures.
 
 ### Study
 
-Look at the question, show the answer, then rate it **Again**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
+Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
 
 <img src="images/card.webp" width="820" alt="A flashcard answer with a flow diagram of blood moving through the heart">
 
@@ -132,7 +132,7 @@ You can also **ask** questions about your lectures, **search** all of them, and 
 | | Mac | Windows |
 |---|---|---|
 | **Needs** | macOS 13 or later | Windows 10 or later, 64-bit |
-| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 289 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 183 MB) |
+| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 289 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 184 MB) |
 
 ### Open it on a Mac
 
@@ -189,6 +189,7 @@ You can also use another AI model that's already on your computer.
 
 - Your lectures, notes and flashcards are saved on your computer.
 - There are no accounts, ads or tracking.
+- Your files can only be opened from your own account on the computer.
 - If you connect Claude, the lecture text it needs is sent to Anthropic. With the free AI, it isn't sent anywhere.
 - The app goes online to check GitHub for updates, and to download the free AI from Hugging Face if you choose it.
 
@@ -206,7 +207,7 @@ The app makes a backup every day. In **Settings > Backups**, you can keep a copy
 2. Copy the file to the new computer and install the app there.
 3. On the first screen, choose **I have a backup from another computer**.
 
-The same file works on Mac and Windows, and includes your PDFs. It isn't locked with a password, so keep it somewhere private.
+The same file works on Mac and Windows, and includes your PDFs. You can lock it with a password, but there's no way to open it if you forget it.
 
 ## Questions
 
@@ -214,6 +215,14 @@ The same file works on Mac and Windows, and includes your PDFs. It isn't locked 
 <summary><b>Is it really free?</b></summary>
 <br>
 Yes. The app and the free AI cost nothing. If you connect Claude, it uses your own Claude plan or API key.
+</details>
+
+<details>
+<summary><b>Is it safe to download?</b></summary>
+<br>
+Every version is scanned for viruses with Microsoft Defender and ClamAV before it's released, and tested on real Mac and Windows computers. The warning you see the first time is because the app isn't registered with Apple or Microsoft. Only download it from this page.
+<br><br>
+To check your download is the real one, compare its SHA-256 with the one shown beside it on the <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest">release page</a>. On a Mac, type <code>shasum -a 256</code> and a space in Terminal, then drag the file in. On Windows, use <code>certutil -hashfile</code>, then the file, then <code>SHA256</code>.
 </details>
 
 <details>

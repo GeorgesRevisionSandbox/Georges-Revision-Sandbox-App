@@ -18,11 +18,15 @@ Your lectures, PDFs, notes, flashcards, progress and settings are saved in the a
 
 - **The free AI:** if you choose to download it, it comes from Hugging Face, which sees your IP address. After that, it runs on your computer.
 
-- **Claude:** if you connect your Claude or add a Claude key, the lecture text needed for what you ask goes to Anthropic under its own terms and privacy policy. You sign in on Anthropic’s own page, using its program Claude Code, and this app never sees your password or sign-in. If you let the Claude app look things up, what it reads from your lectures goes to Anthropic too. A key is kept on your computer and only ever sent to Anthropic.
+- **Claude:** if you connect your Claude or add a Claude key, the lecture text needed for what you ask goes to Anthropic under its own terms and privacy policy. You sign in on Anthropic’s own page, using its program Claude Code, and this app never sees your password or sign-in. If you let the Claude app look things up, what it reads from your lectures goes to Anthropic too. A key is encrypted by your computer’s own secure storage and only ever sent to Anthropic.
 
 ## Keeping it safe
 
-Anyone who can use your computer account can open the app, and backup files aren’t locked with a password. Keep them somewhere private. Don’t add anything that identifies a patient or another person.
+Your files can only be opened from your own account on the computer, but anyone using that account can open the app. The notes themselves aren’t encrypted, so turn on FileVault (Mac) or BitLocker or device encryption (Windows) if your computer could be lost or stolen.
+
+When you download a backup, you can lock it with a password, which encrypts it. The password isn’t saved and can’t be reset. The automatic daily backups aren’t locked, so keep that folder somewhere private.
+
+The app’s pages can only connect to Anthropic and Hugging Face. Everything else is blocked. The app itself also checks GitHub for updates, and opens your web browser if you click a link. Don’t add anything that identifies a patient or another person.
 
 ## Deleting it
 
