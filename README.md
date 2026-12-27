@@ -4,7 +4,7 @@
 
 # Revision Sandbox
 
-**Turn your lectures into summaries, notes, flashcards and podcasts.**
+**Turn your lectures into summaries, notes, flashcards and podcasts, and grow a forest while you revise.**
 
 Free for Mac and Windows. No account, and your work stays on your own computer.
 
@@ -12,106 +12,178 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 &nbsp;
 <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe"><img src="images/download-windows.svg" height="56" alt="Download for Windows"></a>
 
-[Features](#features) · [Install](#install) · [Choosing an AI](#choosing-an-ai) · [Privacy](#privacy) · [Backups](#backups-and-new-computers) · [Questions](#questions)
+**On a Mac?** Read [how to open it the first time](#open-it-on-a-mac), as your Mac will show a warning.
 
-<img src="images/home.png" width="820" alt="The home page, with a growing tree, a Carry on button and lectures sorted into categories">
+[Make it your own](#make-it-your-own) · [Trees](#grow-a-tree-every-day) · [Lectures](#add-a-lecture-or-write-one) · [My Flashy](#my-flashy) · [Install](#install) · [Choosing an AI](#choosing-an-ai) · [Privacy](#privacy)
+
+<img src="images/home.webp" width="820" alt="The home page, with a tree growing beside its tree buddy">
 
 </div>
 
-## How it works
+## Make it your own
 
-1. **Add a lecture.** PDF, PowerPoint, Keynote, Word, Pages, Excel, e-books, text and photos of handwriting all work.
-2. **Choose what to make.** A summary, full notes, flashcards or a podcast.
-3. **Revise.** Page links take you back to the slide each point came from, so you can check it.
+Call the app whatever you like. Type a name in **Settings > App name** and the title is redrawn in leafy letters. Then pick one of seven themes, in light or dark.
 
-## Features
+<img src="images/own.webp" width="820" alt="Four versions of the home page, named Sam's Study Den, Finals HQ, Med School Mode and Night Owl Notes, each in a different theme">
 
-### Summaries for the exam
+You can also change the text size, and how long flashcards wait before they come back.
 
-The key points, the facts worth learning and the things that are easy to mix up, on one page.
+## Grow a tree every day
 
-<img src="images/summary.png" width="820" alt="A lecture summary with key facts, each linked to a page">
+You plant one seed a day. Reading, flashcards, podcasts and questions earn **dewdrops**, and 100 dewdrops grow a full tree. Each finished tree gives you a gift with new seeds.
 
-### Full notes
+Every tree has its own **tree buddy**, who keeps you company at the top of each page.
 
-The whole lecture laid out neatly, with headings, tables and page links.
+<img src="images/buddies.webp" width="820" alt="Four legendary trees with their matching buddies: Rainbow Gum, Starlight, Candyfloss and Wisdom">
 
-<img src="images/notes.png" width="820" alt="Lecture notes with headings, a table and page links">
+There are **100 trees** to find, from common ones like Oak and Maple to legendary ones like these.
 
-### Flashcards that come back when you need them
+<img src="images/trees.webp" width="820" alt="Twelve trees with their named buddies, including Phoenix, Galaxy, Crystal, Unicorn, Aurora, Toadstool and Giant Sunflower">
 
-Cards are made from your lecture, with diagrams where they help. Rate each one, and **My Flashy** brings it back when it's due.
+<table><tr>
+<td width="50%"><img src="images/seeds.webp" alt="The seed bag, showing the seeds found so far"><br><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
+<td width="50%"><img src="images/forest.webp" alt="A calendar with a tree on each day of revision"><br><b>Your forest.</b> A calendar of the trees you've grown.</td>
+</tr></table>
 
-<img src="images/flashy.png" width="820" alt="A flashcard answer with a flow diagram">
+## Add a lecture, or write one
 
-<img src="images/myflashy.png" width="820" alt="My Flashy, showing flashcard decks grouped by category">
+**Add your own files.** PDF, PowerPoint, Keynote, Word, Pages, Excel, e-books, text and photos of handwriting all work. The app can make a summary, full notes, flashcards and a podcast from them.
+
+**Or start from a blank page.** Write your own notes, and they become a lecture like any other. You can make a summary, flashcards or a podcast from what you've written.
+
+<img src="images/write.webp" width="820" alt="Writing notes from scratch, with buttons for headings, bold and lists">
+
+### Summaries and full notes
+
+A summary puts the key points, facts and easy mix-ups on one page. Full notes lay out the whole lecture. Page links take you to the slide each point came from, so you can check it.
+
+If something's wrong or missing, press **Edit** and change it yourself.
+
+<img src="images/summary.webp" width="820" alt="A lecture summary with key facts linked to pages">
+
+<img src="images/notes.webp" width="820" alt="Full lecture notes with headings, a table and page links">
 
 ### Podcasts you can interrupt
 
-Two voices talk you through the lecture. Press **I've got a question** and they'll stop and answer it. The voices come with the app, so there's nothing extra to download.
+Two voices talk you through the lecture. Press **I've got a question** and they'll stop and answer it. The voices come with the app.
 
-<img src="images/podcast.png" width="820" alt="A podcast with two hosts and a button to ask a question">
+<img src="images/podcast.webp" width="820" alt="A podcast with two hosts and a button to ask a question">
 
-### Link Tree
+## My Flashy
 
-See which topics come up in more than one lecture, what each lecture says about them and how they connect. You can test yourself on any link.
+All your flashcards live here, sorted into the same categories as your lectures. It shows how many cards are new, due, or need another try.
 
-<img src="images/tree.png" width="820" alt="Link Tree, showing topics shared between lectures">
+<img src="images/myflashy.webp" width="820" alt="My Flashy, with decks grouped by category and the number of cards due">
 
-### Split screen
+### Study
 
-Open your PDF beside your summary, or a podcast beside your notes.
+Look at the question, show the answer, then rate it **Again**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
 
-<img src="images/split.png" width="820" alt="A summary on the left with the original PDF on the right">
+<img src="images/card.webp" width="820" alt="A flashcard answer with a flow diagram of blood moving through the heart">
 
-### And more
+- **Custom study** goes through the cards you pick, such as one deck or one flag colour.
+- **Flags** mark cards to come back to, in three colours.
+- **Suspend** puts a card away until you want it back.
+- **Browse cards** shows every card, so you can find, change or delete them.
 
-- **Ask:** ask a question about your lectures and see which pages the answer came from.
-- **Search:** find a word in any lecture.
-- **Categories:** sort lectures into categories, with as many levels as you like.
-- **Your tree:** it grows as you revise, with a new one to grow each day.
-- **Themes:** change the colours in Settings, including dark mode.
+### Make your own cards
 
-*The pictures show sample lectures written for this page.*
+Cards can be made from your lecture, or you can write them yourself.
+
+| Type | What it does |
+|---|---|
+| **Basic** | A question on the front and an answer on the back |
+| **Basic (and reversed card)** | Makes a second card with the sides swapped |
+| **Cloze** | Hides words in a sentence for you to fill in |
+| **Image Occlusion** | Covers the labels on a picture for you to name |
+
+<img src="images/add.webp" width="820" alt="Making a cloze card by hiding words in a sentence">
+
+### Learn a diagram
+
+Add a picture and drag boxes over its labels. Each box becomes a card, which makes this handy for anatomy.
+
+<img src="images/occlusion.webp" width="820" alt="Covering the labels on a diagram of a tooth">
+
+<img src="images/occlusion-study.webp" width="820" alt="The question, with a label hidden, and the answer, showing Dentine">
+
+### Bring in your Anki decks
+
+Already have decks in Anki? Import them with their pictures, and check them before they're added. If a card is the wrong way round, turn it over.
+
+<img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
+
+## See how it all connects
+
+**Link Tree** finds topics that come up in more than one lecture and shows what each lecture says. You can test yourself on any of them.
+
+<img src="images/links.webp" width="820" alt="Link Tree, showing topics shared between lectures">
+
+**Split screen** puts two things side by side, such as your summary and the original PDF.
+
+<img src="images/split.webp" width="820" alt="A summary beside the original PDF">
+
+You can also **ask** questions about your lectures, **search** all of them, and sort them into as many **categories** as you like. A short tour shows you around, and you can replay it from Settings.
+
+*The pictures use sample lectures written for this page.*
 
 ## Install
 
 | | Mac | Windows |
 |---|---|---|
 | **Needs** | macOS 13 or later | Windows 10 or later, 64-bit |
-| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 290 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 185 MB) |
+| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 289 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 183 MB) |
 
-The app isn't registered with Apple or Microsoft, which costs money, so your computer shows a warning the first time. Only carry on if you downloaded it from this page and trust whoever sent you here.
+### Open it on a Mac
 
-**Mac**
+The first time, your Mac will say it couldn't check the app.
 
-1. Open the `.dmg` and drag Revision Sandbox into **Applications**.
-2. Open the app. When the warning appears, press **Done**.
-3. Go to **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
+**Why does that happen?** Apple checks apps for known malware when the developer is in its paid programme, which costs [99 US dollars a year](https://developer.apple.com/programs/enroll/). This is a free app and that fee hasn't been paid, so **Apple hasn't checked it**. Your Mac shows this warning for any downloaded app Apple hasn't checked. It doesn't mean something harmful was found.
 
-**Windows**
+Only carry on if you downloaded it from this page and you're happy to trust it.
 
-1. Open the `.exe`.
-2. If a blue box appears, press **More info**, then **Run anyway**.
+**1. Open the file you downloaded and drag Revision Sandbox onto Applications.**
 
-You only do this once. After that, the app downloads its own updates.
+<img src="images/mac-1.webp" width="480" alt="The Mac installer window, with an arrow from Revision Sandbox to the Applications folder">
+
+**2. Open Revision Sandbox from your Applications folder. When this warning appears, press Done.** Don't press Move to Trash, as that deletes the app.
+
+<img src="images/mac-2.webp" width="260" alt="A Mac warning saying Revision Sandbox was not opened, with Done circled">
+
+**3. Open System Settings, choose Privacy & Security and scroll down to Security. Press Open Anyway.**
+
+<img src="images/mac-3.webp" width="640" alt="Mac Privacy and Security settings, with Open Anyway circled">
+
+**4. Your Mac will ask once more.** Press **Open Anyway**, then enter your Mac password or use Touch ID. This is your Mac asking, and the app never sees your password.
+
+That's it. From then on, it opens like any other app.
+
+**Can't see Open Anyway?** It's only there for about an hour after you try to open the app, so do step 2 again. A work or university Mac may not allow it. [Apple's own guide](https://support.apple.com/guide/mac-help/open-an-app-by-overriding-security-settings-mh40617/mac) covers the same steps.
+
+### Open it on Windows
+
+1. Open the `.exe` file you downloaded.
+2. If a blue box says Windows protected your PC, press **More info**, then **Run anyway**. It appears because the app isn't registered with Microsoft.
+
+After that, the app downloads its own updates.
 
 ## Choosing an AI
 
-The app uses AI to write your summaries, notes, flashcards and podcasts. You choose which one in **Settings > AI**.
+The app uses AI to write summaries, notes, flashcards and podcasts. You choose which one in **Settings > AI**. Writing your own notes and cards doesn't need AI at all.
 
 | | Free AI | Your Claude account |
 |---|---|---|
+| **What it is** | Gemma, made by Google DeepMind | Claude, made by Anthropic |
 | **Cost** | Free | Uses your own Claude plan or API key |
-| **Where it runs** | On your computer | Online, through Anthropic |
+| **Where it runs** | On your computer | Online |
 | **Setup** | One download of about 3 GB | Connect it in Settings |
 | **Works offline** | Yes, once downloaded | No |
 | **Best for** | Getting started, or keeping everything private | More accurate, faster results |
 
-You can also use another AI model you already have on your computer.
+You can also use another AI model that's already on your computer.
 
 > [!IMPORTANT]
-> AI can get things wrong. Check anything important against your lecture.
+> AI can get things wrong. Check anything important against your lecture, and never use it to treat a patient.
 
 ## Privacy
 
@@ -120,13 +192,13 @@ You can also use another AI model you already have on your computer.
 - If you connect Claude, the lecture text it needs is sent to Anthropic. With the free AI, it isn't sent anywhere.
 - The app goes online to check GitHub for updates, and to download the free AI from Hugging Face if you choose it.
 
-Please don't add anything that identifies a patient or another person.
+Please don't add anything that identifies a patient or another person. The full details are in the [privacy notice](PRIVACY.md) and [terms of use](TERMS.md).
 
 ## Backups and new computers
 
-The app makes a backup every day. You can also keep a second copy in a folder such as iCloud Drive or OneDrive, which stores it online with that company.
+The app makes a backup every day. In **Settings > Backups**, you can keep a copy in a folder on your computer, or choose somewhere else, such as a USB stick.
 
-<img src="images/backup.png" width="820" alt="Backup settings, with buttons to download a backup or restore from a file">
+<img src="images/backup.webp" width="820" alt="Backup settings, with a choice of folder and buttons to download or restore a backup">
 
 **To move to a new computer:**
 
@@ -170,6 +242,17 @@ In Settings, choose <b>Erase everything on this computer</b>, then delete any ba
 
 **Something else, or found a problem?** Email [grsquery@gmail.com](mailto:grsquery@gmail.com).
 
+## Credits
+
+- **Anki** is made by [Ankitects Pty Ltd and contributors](https://apps.ankiweb.net), and the name is their trademark. This app reads and saves Anki's file format using its own code.
+- **The free AI** is [Gemma](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF) by Google DeepMind, packed by Unsloth and shared under the Apache 2.0 licence.
+- **Claude** and **Claude Code** are made by [Anthropic](https://www.anthropic.com).
+- **The podcast voices** are [Phonon](https://huggingface.co/gradium/phonon-31m-en) by Gradium, under the Apache 2.0 licence.
+
+The rest are listed in [credits and licences](CREDITS.md).
+
 ---
 
-<sub>Revision Sandbox isn't linked to any university, Anthropic or Google.</sub>
+<sub>Revision Sandbox isn't made, approved or supported by Ankitects, Anthropic, Google, Apple, Microsoft or any university. Names and trademarks belong to their owners.</sub>
+
+<sub>[Privacy](PRIVACY.md) · [Terms of use](TERMS.md) · [Credits and licences](CREDITS.md)</sub>
