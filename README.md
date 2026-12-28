@@ -57,6 +57,8 @@ There are **100 trees** to find, from common ones like Oak and Maple to legendar
 
 A summary puts the key points, facts and easy mix-ups on one page. Full notes lay out the whole lecture. Page links take you to the slide each point came from, so you can check it.
 
+Have a whole module to get through? Open a category and make notes, podcasts or flashcards for every lecture in it at once.
+
 If something's wrong or missing, press **Edit** and change it yourself.
 
 <img src="images/summary.webp" width="820" alt="A lecture summary with key facts linked to pages">
@@ -71,20 +73,63 @@ Two voices talk you through the lecture. Press **I've got a question** and they'
 
 ## My Flashy
 
-All your flashcards live here, sorted into the same categories as your lectures. It shows how many cards are new, due, or need another try.
+All your flashcards live here, in decks. Decks made from a lecture are sorted like your lectures to start with, and you can move them however you like without changing the lectures.
 
-<img src="images/myflashy.webp" width="820" alt="My Flashy, with decks grouped by category and the number of cards due">
+<img src="images/myflashy.webp" width="820" alt="My Flashy, with decks inside decks, and how many cards are new, to try again and due">
 
 ### Study
 
-Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
+Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner. You can change how long each one waits, for everything or for a single deck.
 
 <img src="images/card.webp" width="820" alt="A flashcard answer with a flow diagram of blood moving through the heart">
 
+Every card is in one of these places:
+
+| | What it means |
+|---|---|
+| **New** | You haven't rated it yet |
+| **Try again** | You rated it Forgot, and it's ready for another go |
+| **Due** | You rated it Hard, Good or Easy, and it's time to see it again |
+| **Waiting** | You've rated it, and it isn't ready to come back yet |
+| **Suspended** | You've put it away until you want it back |
+
+You can study with just the keyboard:
+
+| Key | What it does |
+|---|---|
+| **Space** | Turns the card over, as often as you like |
+| **1** to **4** | Forgot, Hard, Good, Easy |
+| **←** | Undoes the last card, right back to the first one |
+| **→** | Goes forward again |
+| **B** **G** **R** | Blue, green or red flag |
+| **S** | Suspends the card |
+| **A** | Asks the AI about it |
+
 - **Custom study** goes through the cards you pick, such as one deck or one flag colour.
-- **Flags** mark cards to come back to, in three colours.
-- **Suspend** puts a card away until you want it back.
-- **Browse cards** shows every card, so you can find, change or delete them.
+- **Flick through** shows a deck without rating anything.
+- **Browse cards** shows every card, so you can find, change, move or delete them.
+
+### See what's waiting, or start a deck again
+
+**More > Waiting cards** shows how many cards are waiting in each deck. Press a deck to see the cards and when each one comes back.
+
+Press **Reset** to make a deck's cards new again. Flags and suspended cards stay as they are, and you can undo it.
+
+<img src="images/waiting.webp" width="820" alt="Waiting cards, listed by deck with the number waiting and a Reset button beside each">
+
+### Ask about a card
+
+Stuck on a card? Press **Ask about this card** while you study. The AI explains it using your own lectures, or you can type your own question.
+
+<img src="images/ask.webp" width="820" alt="A flashcard with the Ask window open beside it, ready to explain the card">
+
+### Keep it tidy
+
+Press **Reorganise** to drag decks where you want them, or to choose several and move or delete them together. Drop one deck on another to put it inside. Right-click a deck (two fingers on a Mac) to add a subdeck, rename it, recolour it or reset it.
+
+Changed your mind? Press **Undo**. It takes back moves, resets, imports and deleted cards for as long as the app is open.
+
+<img src="images/reorganise.webp" width="820" alt="Dragging a deck into another deck">
 
 ### Make your own cards
 
@@ -92,7 +137,7 @@ Cards can be made from your lecture, or you can write them yourself.
 
 | Type | What it does |
 |---|---|
-| **Basic** | A question on the front and an answer on the back |
+| **Basic** | A question on the front and an answer on the back, or just a front if it only gives information |
 | **Basic (and reversed card)** | Makes a second card with the sides swapped |
 | **Cloze** | Hides words in a sentence for you to fill in |
 | **Image Occlusion** | Covers the labels on a picture for you to name |
@@ -109,7 +154,7 @@ Add a picture and drag boxes over its labels. Each box becomes a card, which mak
 
 ### Bring in your Anki decks
 
-Already have decks in Anki? Import them with their pictures, and check them before they're added. If a card is the wrong way round, turn it over.
+Already have decks in Anki? Import them with their pictures and deck layout, and check them before they're added. If a card is the wrong way round, turn it over.
 
 <img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
 
@@ -165,7 +210,7 @@ That's it. From then on, it opens like any other app.
 1. Open the `.exe` file you downloaded.
 2. If a blue box says Windows protected your PC, press **More info**, then **Run anyway**. It appears because the app isn't registered with Microsoft.
 
-After that, the app downloads its own updates.
+After that, the app looks for updates each time you open it, and shows you what's new before you install one.
 
 ## Choosing an AI
 
@@ -197,7 +242,7 @@ Please don't add anything that identifies a patient or another person. The full 
 
 ## Backups and new computers
 
-The app makes a backup every day. In **Settings > Backups**, you can keep a copy in a folder on your computer, or choose somewhere else, such as a USB stick.
+The app makes a backup every day. It holds your lectures, notes, categories and flashcards, with when each card is due and which ones are suspended. In **Settings > Backups**, you can keep a copy in a folder on your computer, or choose somewhere else, such as a USB stick.
 
 <img src="images/backup.webp" width="820" alt="Backup settings, with a choice of folder and buttons to download or restore a backup">
 
@@ -220,7 +265,7 @@ Yes. The app and the free AI cost nothing. If you connect Claude, it uses your o
 <details>
 <summary><b>Is it safe to download?</b></summary>
 <br>
-Every version is scanned for viruses with Microsoft Defender and ClamAV before it's released, and tested on real Mac and Windows computers. The warning you see the first time is because the app isn't registered with Apple or Microsoft. Only download it from this page.
+The app is scanned for viruses with Microsoft Defender and ClamAV whenever the program itself changes. Smaller updates only change its screens. The warning you see the first time is because the app isn't registered with Apple or Microsoft. Only download it from this page.
 <br><br>
 To check your download is the real one, compare its SHA-256 with the one shown beside it on the <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest">release page</a>. On a Mac, type <code>shasum -a 256</code> and a space in Terminal, then drag the file in. On Windows, use <code>certutil -hashfile</code>, then the file, then <code>SHA256</code>.
 </details>
