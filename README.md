@@ -183,9 +183,21 @@ A lecture's own tabs work the same way, so your summary can sit beside the origi
 
 ## See how it all connects
 
-**Link Tree** finds topics that come up in more than one lecture and shows what each lecture says. You can test yourself on any of them.
+Exam questions rarely stick to one lecture. **Link Tree** finds the topics that come up in more than one of yours and puts them on one page, with the biggest links at the top.
 
-<img src="images/links.webp" width="820" alt="Link Tree, showing topics shared between lectures">
+<img src="images/links.gif" width="820" alt="Using Link Tree: opening a topic to see what each lecture says, following a connection to another topic, searching for valves, then opening that page of the lecture">
+
+- **See every side of a topic.** Open one to read why it matters and what each lecture says about it.
+- **Jump to the page.** Each point has its page number, and pressing it opens that lecture there.
+- **Follow the connections.** Links show how one topic leads to another, such as *large surface areas* speeding up *capillary exchange*.
+- **Test yourself across lectures.** Press **Test me on this** for questions that make you join them up, or **Explain the link** to go through it.
+- **Find what you need.** Search for a topic, or show just one lecture or category.
+
+You choose which lectures go in, and you can make as many trees as you like, such as one for each module.
+
+<img src="images/links-new.webp" width="820" alt="Making a new Link Tree by ticking the lectures to link together">
+
+## Everything else
 
 You can also **ask** questions about your lectures, **search** all of them, and sort them into as many **categories** as you like. A short tour shows you around, and you can replay it from Settings.
 
