@@ -166,15 +166,26 @@ Already have decks in Anki? Import them with their pictures and deck layout, and
 
 <img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
 
+## Split screen and windows
+
+Have your lecture and your flashcards open together, and arrange them however suits you.
+
+<img src="images/split.gif" width="820" alt="Dragging My Flashy beside a lecture, resizing the two sides, moving between lectures, then pulling My Flashy out into a window that moves, resizes and snaps to the edge">
+
+- **Drag it where you want it.** Pull Home, My Flashy or Link Tree up from the bottom bar and drop it on the left, the right or in the middle.
+- **Resize anything.** Slide the line between two sides, or pull any edge or corner of a window. Double-click the line to make both sides equal.
+- **Make it a window.** Drag a side away by its top bar and move it anywhere. Drag it to the left or right edge to put it back.
+- **Keep moving about.** Both sides work as normal, so you can go between lectures and categories in one while you study in the other.
+
+A lecture's own tabs work the same way, so your summary can sit beside the original PDF.
+
+<img src="images/split.webp" width="820" alt="A summary beside the original PDF">
+
 ## See how it all connects
 
 **Link Tree** finds topics that come up in more than one lecture and shows what each lecture says. You can test yourself on any of them.
 
 <img src="images/links.webp" width="820" alt="Link Tree, showing topics shared between lectures">
-
-**Split screen** puts two things side by side, such as your summary and the original PDF.
-
-<img src="images/split.webp" width="820" alt="A summary beside the original PDF">
 
 You can also **ask** questions about your lectures, **search** all of them, and sort them into as many **categories** as you like. A short tour shows you around, and you can replay it from Settings.
 
