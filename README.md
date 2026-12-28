@@ -14,6 +14,8 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 
 <a href="#open-it-on-a-mac"><img src="images/mac-help.svg" width="620" alt="Downloading on a Mac? Your Mac will block it the first time. Press here for the 4 quick steps"></a>
 
+<img src="images/tour.gif" width="820" alt="The app in use: a lecture opened from the sidebar, notes and flashcards pulled out into their own windows, a question asked about a card and answered from the lecture, then a word searched across every lecture">
+
 </div>
 
 > [!IMPORTANT]
@@ -385,7 +387,7 @@ It depends on how powerful your computer is. Closing other apps can help. Connec
 <details>
 <summary><b>How do I delete everything?</b></summary>
 <br>
-In Settings, choose <b>Erase everything on this computer</b>, then delete any backups you don't want.
+In <b>Settings > Delete</b>, press <b>Delete the app and its data</b>. It removes the app and everything it saved, and you choose whether to keep your backups. Do it this way instead of dragging the app to the Trash or uninstalling it, as that leaves your notes on the computer.
 </details>
 
 **Something else, or found a problem?** Email [grsquery@gmail.com](mailto:grsquery@gmail.com).

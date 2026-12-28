@@ -14,7 +14,7 @@ Your lectures, PDFs, notes, flashcards, progress and settings are saved in the a
 
 ## When the app goes online
 
-- **Updates:** it checks GitHub for new versions a few times a day. GitHub sees your IP address, as any website would. Nothing about you or your notes is sent.
+- **Updates:** it checks GitHub for new versions when it opens, and about once an hour while it’s open. GitHub sees your IP address, as any website would. Nothing about you or your notes is sent.
 
 - **The free AI:** if you choose to download it, it comes from Hugging Face, which sees your IP address. After that, it runs on your computer.
 
@@ -30,7 +30,7 @@ The app’s pages can only connect to Anthropic and Hugging Face. Everything els
 
 ## Deleting it
 
-In Settings, choose “Erase everything on this computer”. Then delete any backups you don’t want. Deleting the app on its own may leave your notes behind.
+In Settings, choose “Delete the app and its data”. It removes the app and everything it saved, and you choose whether to keep your backups. Deleting the app any other way leaves your notes on the computer, as an app can’t clean up once it’s gone.
 
 ## If you email
 
