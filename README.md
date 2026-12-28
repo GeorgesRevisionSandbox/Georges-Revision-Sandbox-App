@@ -12,9 +12,22 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 &nbsp;
 <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe"><img src="images/download-windows.svg" height="56" alt="Download for Windows"></a>
 
-**On a Mac?** Read [how to open it the first time](#open-it-on-a-mac), as your Mac will show a warning.
+<a href="#open-it-on-a-mac"><img src="images/mac-help.svg" width="620" alt="Downloading on a Mac? Your Mac will block it the first time. Press here for the 4 quick steps"></a>
 
-[Make it your own](#make-it-your-own) · [Trees](#grow-a-tree-every-day) · [Lectures](#add-a-lecture-or-write-one) · [My Flashy](#my-flashy) · [Install](#install) · [Choosing an AI](#choosing-an-ai) · [Privacy](#privacy)
+</div>
+
+> [!IMPORTANT]
+> **On a Mac, do this the first time you open it:**
+> 1. Drag **Revision Sandbox** onto **Applications**, then open it.
+> 2. When the warning appears, press **Done**, not Move to Trash.
+> 3. Go to **System Settings > Privacy & Security**, scroll down and press **Open Anyway**.
+> 4. Press **Open Anyway** once more and enter your Mac password.
+>
+> [See it with pictures, and why it happens](#open-it-on-a-mac)
+
+<div align="center">
+
+[Make it your own](#make-it-your-own) · [Trees](#grow-a-tree-every-day) · [Lectures](#add-a-lecture-or-write-one) · [My Flashy](#my-flashy) · [Spaced repetition](#spaced-repetition) · [Install](#install) · [Choosing an AI](#choosing-an-ai) · [Privacy](#privacy)
 
 <img src="images/home.webp" width="820" alt="The home page, with a tree growing beside its tree buddy">
 
@@ -26,7 +39,13 @@ Call the app whatever you like. Type a name in **Settings > App name** and the t
 
 <img src="images/own.webp" width="820" alt="Four versions of the home page, named Sam's Study Den, Finals HQ, Med School Mode and Night Owl Notes, each in a different theme">
 
-You can also change the text size, and how long flashcards wait before they come back.
+**Pick your app icon** in **Settings > App icon**. Choose from the set, or use a picture of your own.
+
+<img src="images/icons.webp" width="640" alt="Ten app icons to choose from, with trees and leaves growing out of open books in different colours">
+
+On Windows, your shortcuts change too. On a Mac, your icon shows in the Dock while the app is open.
+
+You can also change the text size, and [how your flashcards are spaced](#spaced-repetition).
 
 ## Grow a tree every day
 
@@ -83,9 +102,9 @@ All your flashcards live here, in decks. Decks made from a lecture are sorted li
 
 ### Study
 
-Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
+Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. Each button shows when you'll see the card again. Cards you know wait longer every time, and ones you find hard come back sooner.
 
-The **Study** button takes due cards first, then try again, then new. If you rate a card to come back in 15 minutes, it's the next one you see once that time is up. You can change how long each one waits, for everything or for a single deck.
+The **Study** button takes due cards first, then try again, then new. If you forget a card, it comes back in 15 minutes. It stays in your round until you've put it off for a day or more, so if you reach the end before the 15 minutes are up, you'll see it again straight away.
 
 <img src="images/card.webp" width="820" alt="A flashcard answer with a flow diagram of blood moving through the heart">
 
@@ -114,6 +133,31 @@ You can study with just the keyboard:
 - **Custom study** goes through the cards you pick, such as one deck or one flag colour.
 - **Flick through** shows a deck without rating anything.
 - **Browse cards** shows every card, so you can find, change, move or delete them.
+
+### Spaced repetition
+
+You remember things for longer when you go over them just before you'd forget. So every time you get a card right, the gap before you see it again grows. With the standard settings, pressing **Good** each time brings a new card back after about 2 days, then 11 days, then 6 weeks, then 5 months.
+
+The app keeps track of three things for every card: how likely you are to remember it today, how long it sticks for, and how hard you find it. When your chance of remembering drops to 90%, the card is due. If you forget one, it comes back in 15 minutes and builds up again from a smaller gap. Press **Why these times?** on any card to see its numbers.
+
+It uses [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/ABC-of-FSRS), a free, open formula built from research into how people forget. It also learns from you: after 30 answers on later days, it starts to stretch or shorten the gaps to match your own memory.
+
+<img src="images/spacing.webp" width="820" alt="Flashcard spacing settings, with Lighter, Balanced and Thorough, a slider for how much to remember, and the gaps a new card would have">
+
+**Change it to suit you** in **Settings > Flashcard spacing**, or give a deck its own in **Deck settings**. Do the same on a category, and every deck inside follows it, including ones you add later:
+
+| | What it does |
+|---|---|
+| **Lighter, Balanced, Thorough** | Aim to remember 85%, 90% or 95%. Higher means more reviews. The slider goes from 70% to 97% |
+| **Exam date** | Fits the reviews in before your exam, so no card waits past it |
+| **Forgot** | How soon a forgotten card comes back |
+| **First gaps** | Your own first gap for Hard, Good and Easy |
+| **How fast gaps grow** | Makes later gaps longer or shorter |
+| **Longest gap** | The most a card can ever wait |
+| **New cards a day** | A limit on new cards, if you want one |
+| **Fit the gaps to my memory** | Turns the learning from your answers on or off |
+
+The preview shows the gaps you'll get as you change things, and one button puts the recommended formula back. Cards that are already waiting keep their day, unless you choose to move them.
 
 ### See what's waiting, or start a deck again
 
@@ -166,6 +210,23 @@ Already have decks in Anki? Import them with their pictures and deck layout, and
 
 <img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
 
+If the file has progress in it, you can carry on from there or start fresh. You can also keep its formula or use your own.
+
+### Export your cards, with or without your progress
+
+**More > Export to Anki** saves a deck, or all of them, as an Anki file. You make two choices:
+
+| | Keep | Or not |
+|---|---|---|
+| **Progress** | Ratings, due dates, flags and suspended cards go too, so you can carry on where you left off | **Start fresh** makes every card new, which is best for sharing |
+| **Formula** | Your spacing settings go too. An exam date is only included if you keep your progress | **Reset it** and the cards use whatever is set where they're opened |
+
+They work in any mix, so you can have fresh cards with the same formula. The file opens in this app and in Anki. If you bring back a deck you already have, its cards aren't doubled up, and their progress is updated if the file's is newer.
+
+In Anki, tick the option to import learning progress to keep it. To use the formula there, import the deck presets too and turn on FSRS in the deck options.
+
+<img src="images/export.webp" width="820" alt="Exporting a deck, with a choice to keep or reset your progress and your formula">
+
 ## Split screen and windows
 
 Have your lecture and your flashcards open together, and arrange them however suits you.
@@ -208,9 +269,11 @@ You can also **ask** questions about your lectures, **search** all of them, and 
 | | Mac | Windows |
 |---|---|---|
 | **Needs** | macOS 13 or later | Windows 10 or later, 64-bit |
-| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 289 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 184 MB) |
+| **Download** | [Mac installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg) (about 290 MB) | [Windows installer](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe) (about 185 MB) |
 
 ### Open it on a Mac
+
+**4 quick steps, once only.**
 
 The first time, your Mac will say it couldn't check the app.
 
@@ -333,6 +396,7 @@ In Settings, choose <b>Erase everything on this computer</b>, then delete any ba
 - **The free AI** is [Gemma](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF) by Google DeepMind, packed by Unsloth and shared under the Apache 2.0 licence.
 - **Claude** and **Claude Code** are made by [Anthropic](https://www.anthropic.com).
 - **The podcast voices** are [Phonon](https://huggingface.co/gradium/phonon-31m-en) by Gradium, under the Apache 2.0 licence.
+- **FSRS**, the spaced repetition formula, is by [Open Spaced Repetition](https://github.com/open-spaced-repetition). The app uses its own code for it.
 
 The rest are listed in [credits and licences](CREDITS.md).
 
