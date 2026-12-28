@@ -40,6 +40,10 @@ There are **100 trees** to find, from common ones like Oak and Maple to legendar
 
 <img src="images/trees.webp" width="820" alt="Twelve trees with their named buddies, including Phoenix, Galaxy, Crystal, Unicorn, Aurora, Toadstool and Giant Sunflower">
 
+Seeds come in four rarities: **Common**, **Uncommon**, **Rare** and **Legendary**. Each one opens differently, and the rarer the seed, the bigger the show.
+
+<img src="images/gift.gif" width="640" alt="Opening a legendary seed, with golden rays, fireworks and the Starlight Tree on a glowing card">
+
 <table><tr>
 <td width="50%"><img src="images/seeds.webp" alt="The seed bag, showing the seeds found so far"><br><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
 <td width="50%"><img src="images/forest.webp" alt="A calendar with a tree on each day of revision"><br><b>Your forest.</b> A calendar of the trees you've grown.</td>
@@ -79,7 +83,9 @@ All your flashcards live here, in decks. Decks made from a lecture are sorted li
 
 ### Study
 
-Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner. You can change how long each one waits, for everything or for a single deck.
+Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good** or **Easy**. That decides when you'll see the card again, so the ones you find hard come back sooner.
+
+The **Study** button takes due cards first, then try again, then new. If you rate a card to come back in 15 minutes, it's the next one you see once that time is up. You can change how long each one waits, for everything or for a single deck.
 
 <img src="images/card.webp" width="820" alt="A flashcard answer with a flow diagram of blood moving through the heart">
 
@@ -127,7 +133,9 @@ Stuck on a card? Press **Ask about this card** while you study. The AI explains 
 
 Press **Reorganise** to drag decks where you want them, or to choose several and move or delete them together. Drop one deck on another to put it inside. Right-click a deck (two fingers on a Mac) to add a subdeck, rename it, recolour it or reset it.
 
-Changed your mind? Press **Undo**. It takes back moves, resets, imports and deleted cards for as long as the app is open.
+Lots of decks? Type in **Find a deck** to jump to one, or press **Close all** to fold them away.
+
+Changed your mind? Press **Undo**. It takes back moves, resets, imports and deleted cards for as long as the app is open. It asks before removing cards you've imported.
 
 <img src="images/reorganise.webp" width="820" alt="Dragging a deck into another deck">
 
@@ -154,7 +162,7 @@ Add a picture and drag boxes over its labels. Each box becomes a card, which mak
 
 ### Bring in your Anki decks
 
-Already have decks in Anki? Import them with their pictures and deck layout, and check them before they're added. If a card is the wrong way round, turn it over.
+Already have decks in Anki? Import them with their pictures and deck layout, and check them before they're added. If a card is the wrong way round, turn it over. If you already have a deck with the same name, you can rename the new one or add the cards to the deck you have.
 
 <img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
 
