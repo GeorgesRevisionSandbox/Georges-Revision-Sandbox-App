@@ -12,9 +12,13 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 &nbsp;
 <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe"><img src="images/download-windows.svg" height="56" alt="Download for Windows"></a>
 
-<a href="#open-it-on-a-mac"><img src="images/mac-help.svg" width="620" alt="Downloading on a Mac? Your Mac will block it the first time. Press here for the 4 quick steps"></a>
+## Quick glance
 
-<img src="images/tour.gif" width="820" alt="The app in use: a lecture opened from the sidebar, notes and flashcards pulled out into their own windows, a question asked about a card and answered from the lecture, then a word searched across every lecture">
+**See it in action in 30 seconds**
+
+<img src="images/quick-glance.gif" width="820" alt="The app in nine steps: open a lecture, check it against the PDF and your sources, listen to it as a podcast, pull your notes out into a window, bring in your flashcards, test yourself, ask about a card and get an answer from the lecture, search every lecture at once, and see how your lectures link up in the Link Tree">
+
+<a href="#open-it-on-a-mac"><img src="images/mac-help.svg" width="620" alt="Downloading on a Mac? Your Mac will block it the first time. Press here for the 4 quick steps"></a>
 
 </div>
 
