@@ -35,7 +35,7 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 
 ## Make it your own
 
-Call the app whatever you like. Type a name in **Settings > App name** and the title is redrawn in leafy letters. Then pick one of seven themes, in light or dark.
+Call the app whatever you like. Type a name in **Settings > App name** and the title is redrawn in leafy letters. Then pick one of 13 themes, in light or dark, from soft pastels to sleek ones like Ink, Midnight, Neon and Noir gold.
 
 <img src="images/own.webp" width="820" alt="Four versions of the home page, named Sam's Study Den, Finals HQ, Med School Mode and Night Owl Notes, each in a different theme">
 
@@ -260,7 +260,7 @@ You choose which lectures go in, and you can make as many trees as you like, suc
 
 ## Everything else
 
-You can also **ask** questions about your lectures, **search** all of them, and sort them into as many **categories** as you like. A short tour shows you around, and you can replay it from Settings.
+You can also **ask** questions about your lectures, **search** all of them, and sort them into as many **categories** as you like. Drag categories, subcategories and lectures to wherever you want them. A short tour shows you around, and you can replay it from Settings.
 
 *The pictures use sample lectures written for this page.*
 
