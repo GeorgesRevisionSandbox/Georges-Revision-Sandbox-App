@@ -12,13 +12,15 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 &nbsp;
 <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe"><img src="images/download-windows.svg" height="56" alt="Download for Windows"></a>
 
+**[Mac download](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Mac.dmg)** · **[Windows download](https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest/download/Revision-Sandbox-Windows.exe)** · **[Opening it on a Mac](#open-it-on-a-mac)**
+
 <a href="#open-it-on-a-mac"><img src="images/mac-help.svg" width="620" alt="Downloading on a Mac? Your Mac will block it the first time. Press here for the 4 quick steps"></a>
 
 ## Quick glance
 
 **See it in action in 30 seconds**
 
-<img src="images/quick-glance.gif" width="820" alt="The app in nine steps: open a lecture, check it against the PDF and your sources, listen to it as a podcast, pull your notes out into a window, bring in your flashcards, test yourself, ask about a card and get an answer from the lecture, search every lecture at once, and see how your lectures link up in the Link Tree">
+<img src="images/quick-glance.webp" width="820" alt="The app in nine steps: open a lecture, check it against the PDF and your sources, listen to it as a podcast, pull your notes out into a window, bring in your flashcards, test yourself, ask about a card and get an answer from the lecture, search every lecture at once, and see how your lectures link up in the Link Tree">
 
 </div>
 
@@ -45,9 +47,11 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 
 **Or write your own.** Start from a blank page, and your notes become a lecture like any other.
 
+<img src="images/summary-notes.webp" width="820" alt="Left: A lecture summary with key facts linked to pages. Right: Full lecture notes with headings, a table and page links">
+
 <table><tr>
-<td width="50%" valign="top"><img src="images/summary.webp" alt="A lecture summary with key facts linked to pages"><br><b>Summary.</b> The key points, facts and easy mix-ups on one page.</td>
-<td width="50%" valign="top"><img src="images/notes.webp" alt="Full lecture notes with headings, a table and page links"><br><b>Full notes.</b> The whole lecture, laid out clearly.</td>
+<td width="410" valign="top"><b>Summary.</b> The key points, facts and easy mix-ups on one page.</td>
+<td width="410" valign="top"><b>Full notes.</b> The whole lecture, laid out clearly.</td>
 </tr></table>
 
 - **Check anything.** Page links take you to the slide each point came from.
@@ -55,13 +59,7 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 - **Do a whole module at once.** Open a category and make notes, podcasts or flashcards for every lecture in it.
 - **Keep it organised.** Sort lectures into as many categories as you like, and drag them into any order.
 
-<details>
-<summary><b>See writing your own notes</b></summary>
-<br>
-
 <img src="images/write.webp" width="820" alt="Writing notes from scratch, with buttons for headings, bold and lists">
-
-</details>
 
 ### Podcasts
 
@@ -91,17 +89,9 @@ Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good
 
 **Stuck on a card?** Press **Ask about this card** and the AI explains it using your own lectures.
 
-<details>
-<summary><b>See asking about a card</b></summary>
-<br>
-
 <img src="images/ask.webp" width="820" alt="A flashcard with the Ask window open beside it, ready to explain the card">
 
-</details>
-
-<details>
-<summary><b>Keyboard shortcuts</b></summary>
-<br>
+#### Keyboard shortcuts
 
 | Key | What it does |
 |---|---|
@@ -113,11 +103,7 @@ Look at the question, show the answer, then rate it **Forgot**, **Hard**, **Good
 | **S** | Suspends the card |
 | **A** | Asks the AI about it |
 
-</details>
-
-<details>
-<summary><b>What New, Try again, Due, Waiting and Suspended mean</b></summary>
-<br>
+#### What New, Try again, Due, Waiting and Suspended mean
 
 Every card is in one of these places:
 
@@ -131,17 +117,11 @@ Every card is in one of these places:
 
 The **Study** button takes due cards first, then try again, then new. If you forget a card, it comes back in 15 minutes. It stays in your round until you've put it off for a day or more, so if you reach the end before the 15 minutes are up, you'll see it again straight away.
 
-</details>
-
-<details>
-<summary><b>Other ways to study</b></summary>
-<br>
+#### Other ways to study
 
 - **Custom study** goes through the cards you pick, such as one deck or one flag colour.
 - **Flick through** shows a deck without rating anything.
 - **Browse cards** shows every card, so you can find, change, move or delete them.
-
-</details>
 
 ### Spaced repetition
 
@@ -155,9 +135,7 @@ The app learns from your answers and adjusts the gaps to fit your memory. You ca
 
 <img src="images/spacing.webp" width="820" alt="Flashcard spacing settings, with Lighter, Balanced and Thorough, a slider for how much to remember, and the gaps a new card would have">
 
-<details>
-<summary><b>Every spacing setting</b></summary>
-<br>
+#### Every spacing setting
 
 **Change it to suit you** in **Settings > Flashcard spacing**, or give a deck its own in **Deck settings**. Do the same on a category, and every deck inside follows it, including ones you add later:
 
@@ -174,17 +152,11 @@ The app learns from your answers and adjusts the gaps to fit your memory. You ca
 
 The preview shows the gaps you'll get as you change things, and one button puts the recommended formula back. Cards that are already waiting keep their day, unless you choose to move them.
 
-</details>
-
-<details>
-<summary><b>How it works out the gaps</b></summary>
-<br>
+#### How it works out the gaps
 
 The app keeps track of three things for every card: how likely you are to remember it today, how long it sticks for, and how hard you find it. When your chance of remembering drops to 90%, the card is due. If you forget one, it comes back in 15 minutes and builds up again from a smaller gap. Press **Why these times?** on any card to see its numbers.
 
 It uses [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/ABC-of-FSRS), a free, open formula built from research into how people forget. It also learns from you: after 30 answers on later days, it starts to stretch or shorten the gaps to match your own memory.
-
-</details>
 
 ### Make your own cards
 
@@ -195,26 +167,20 @@ It uses [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/ABC-o
 | **Cloze** | Hides words in a sentence for you to fill in |
 | **Image Occlusion** | Covers the labels on a picture for you to name |
 
+<img src="images/occlusion-both.webp" width="820" alt="Left: Covering the labels on a diagram of a tooth. Right: The question, with a label hidden, and the answer, showing Dentine">
+
 <table><tr>
-<td width="50%" valign="top"><img src="images/occlusion.webp" alt="Covering the labels on a diagram of a tooth"><br><b>Cover the labels.</b> Drag boxes over a diagram.</td>
-<td width="50%" valign="top"><img src="images/occlusion-study.webp" alt="The question, with a label hidden, and the answer, showing Dentine"><br><b>Test yourself.</b> Each box becomes a card.</td>
+<td width="410" valign="top"><b>Cover the labels.</b> Drag boxes over a diagram.</td>
+<td width="410" valign="top"><b>Test yourself.</b> Each box becomes a card.</td>
 </tr></table>
 
-<details>
-<summary><b>See making a cloze card</b></summary>
-<br>
-
 <img src="images/add.webp" width="820" alt="Making a cloze card by hiding words in a sentence">
-
-</details>
 
 ### Anki decks
 
 **Bring them in** with their pictures, deck layout and progress, and check them before they're added. **Send them out** again as an Anki file, with or without your progress.
 
-<details>
-<summary><b>Importing from Anki</b></summary>
-<br>
+#### Importing from Anki
 
 Already have decks in Anki? Import them with their pictures and deck layout, and check them before they're added. If a card is the wrong way round, turn it over. If you already have a deck with the same name, you can rename the new one or add the cards to the deck you have.
 
@@ -222,11 +188,7 @@ Already have decks in Anki? Import them with their pictures and deck layout, and
 
 If the file has progress in it, you can carry on from there or start fresh. You can also keep its formula or use your own.
 
-</details>
-
-<details>
-<summary><b>Exporting to Anki</b></summary>
-<br>
+#### Exporting to Anki
 
 **More > Export to Anki** saves a deck, or all of them, as an Anki file. You make two choices:
 
@@ -241,15 +203,11 @@ In Anki, tick the option to import learning progress to keep it. To use the form
 
 <img src="images/export.webp" width="820" alt="Exporting a deck, with a choice to keep or reset your progress and your formula">
 
-</details>
-
 ### Keep it tidy
 
 Drag decks where you want them, drop one onto another to put it inside, and press **Undo** if you change your mind.
 
-<details>
-<summary><b>Reorganising your decks</b></summary>
-<br>
+#### Reorganising your decks
 
 Press **Reorganise** to drag decks where you want them, or to choose several and move or delete them together. Drop one deck on another to put it inside. Right-click a deck (two fingers on a Mac) to add a subdeck, rename it, recolour it or reset it.
 
@@ -259,19 +217,13 @@ Changed your mind? Press **Undo**. It takes back moves, resets, imports and dele
 
 <img src="images/reorganise.webp" width="820" alt="Dragging a deck into another deck">
 
-</details>
-
-<details>
-<summary><b>Seeing what’s waiting, or starting a deck again</b></summary>
-<br>
+#### Seeing what’s waiting, or starting a deck again
 
 **More > Waiting cards** shows how many cards are waiting in each deck. Press a deck to see the cards and when each one comes back.
 
 Press **Reset** to make a deck's cards new again. Flags and suspended cards stay as they are, and you can undo it.
 
 <img src="images/waiting.webp" width="820" alt="Waiting cards, listed by deck with the number waiting and a Reset button beside each">
-
-</details>
 
 <br>
 
@@ -281,7 +233,7 @@ Press **Reset** to make a deck's cards new again. Flags and suspended cards stay
 
 Have your lecture and your flashcards open together, and arrange them however suits you.
 
-<img src="images/split.gif" width="820" alt="Dragging My Flashy beside a lecture, resizing the two sides, moving between lectures, then pulling My Flashy out into a window that moves, resizes and snaps to the edge">
+<img src="images/split-moving.webp" width="820" alt="Dragging My Flashy beside a lecture, resizing the two sides, moving between lectures, then pulling My Flashy out into a window that moves, resizes and snaps to the edge">
 
 - **Drag it where you want it.** Pull Home, My Flashy or Link Tree up from the bottom bar and drop it on the left, the right or in the middle.
 - **Resize anything.** Slide the line between two sides, or pull any edge or corner of a window. Double-click the line to make both sides equal.
@@ -290,13 +242,7 @@ Have your lecture and your flashcards open together, and arrange them however su
 
 A lecture's own tabs work the same way, so your summary can sit beside the original PDF.
 
-<details>
-<summary><b>See a summary beside its PDF</b></summary>
-<br>
-
 <img src="images/split.webp" width="820" alt="A summary beside the original PDF">
-
-</details>
 
 <br>
 
@@ -306,7 +252,7 @@ A lecture's own tabs work the same way, so your summary can sit beside the origi
 
 Exam questions rarely stick to one lecture. Link Tree finds the topics that come up in more than one of yours and puts them on one page, with the biggest links at the top.
 
-<img src="images/links.gif" width="820" alt="Using Link Tree: opening a topic to see what each lecture says, following a connection to another topic, searching for valves, then opening that page of the lecture">
+<img src="images/links.webp" width="820" alt="Using Link Tree: opening a topic to see what each lecture says, following a connection to another topic, searching for valves, then opening that page of the lecture">
 
 - **See every side of a topic.** Open one to read why it matters and what each lecture says about it.
 - **Jump to the page.** Each point has its page number, and pressing it opens that lecture there.
@@ -316,13 +262,7 @@ Exam questions rarely stick to one lecture. Link Tree finds the topics that come
 
 You choose which lectures go in, and you can make as many trees as you like, such as one for each module.
 
-<details>
-<summary><b>See making a new Link Tree</b></summary>
-<br>
-
 <img src="images/links-new.webp" width="820" alt="Making a new Link Tree by ticking the lectures to link together">
-
-</details>
 
 <br>
 
@@ -342,11 +282,13 @@ There are **100 trees** to find, from common ones like Oak and Maple to legendar
 
 Seeds come in four rarities: **Common**, **Uncommon**, **Rare** and **Legendary**. Each one opens differently, and the rarer the seed, the bigger the show.
 
-<img src="images/gift.gif" width="640" alt="Opening a legendary seed, with golden rays, fireworks and the Starlight Tree on a glowing card">
+<img src="images/gift.webp" width="640" alt="Opening a legendary seed, with golden rays, fireworks and the Starlight Tree on a glowing card">
+
+<img src="images/seeds-forest.webp" width="820" alt="Left: The seed bag, showing the seeds found so far. Right: A calendar with a tree on each day of revision">
 
 <table><tr>
-<td width="50%" valign="top"><img src="images/seeds.webp" alt="The seed bag, showing the seeds found so far"><br><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
-<td width="50%" valign="top"><img src="images/forest.webp" alt="A calendar with a tree on each day of revision"><br><b>Your forest.</b> A calendar of the trees you've grown.</td>
+<td width="410" valign="top"><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
+<td width="410" valign="top"><b>Your forest.</b> A calendar of the trees you've grown.</td>
 </tr></table>
 
 <br>
@@ -402,21 +344,13 @@ The first time, your Mac will say it couldn't check the app. That's because **Ap
 
 That's it. From then on, it opens like any other app.
 
-<details>
-<summary><b>Can't see Open Anyway?</b></summary>
-<br>
+#### Can't see Open Anyway?
 
 It's only there for about an hour after you try to open the app, so do step 2 again. A work or university Mac may not allow it. [Apple's own guide](https://support.apple.com/guide/mac-help/open-an-app-by-overriding-security-settings-mh40617/mac) covers the same steps.
 
-</details>
-
-<details>
-<summary><b>Why does my Mac show this warning?</b></summary>
-<br>
+#### Why does my Mac show this warning?
 
 Apple checks apps for known malware when the developer is in its paid programme, which costs [99 US dollars a year](https://developer.apple.com/programs/enroll/). This is a free app and that fee hasn't been paid, so **Apple hasn't checked it**. Your Mac shows this warning for any downloaded app Apple hasn't checked. It doesn't mean something harmful was found.
-
-</details>
 
 ### Open it on Windows
 
@@ -487,49 +421,35 @@ The same file works on Mac and Windows, and includes your PDFs. You can lock it 
 
 ## Questions
 
-<details>
-<summary><b>Is it really free?</b></summary>
-<br>
-Yes. The app and the free AI cost nothing. If you connect Claude, it uses your own Claude plan or API key.
-</details>
+### Is it really free?
 
-<details>
-<summary><b>Is it safe to download?</b></summary>
-<br>
+Yes. The app and the free AI cost nothing. If you connect Claude, it uses your own Claude plan or API key.
+
+### Is it safe to download?
+
 The app is scanned for viruses with Microsoft Defender and ClamAV whenever the program itself changes. Smaller updates only change its screens. The warning you see the first time is because the app isn't registered with Apple or Microsoft. Only download it from this page.
 <br><br>
 To check your download is the real one, compare its SHA-256 with the one shown beside it on the <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest">release page</a>. On a Mac, type <code>shasum -a 256</code> and a space in Terminal, then drag the file in. On Windows, use <code>certutil -hashfile</code>, then the file, then <code>SHA256</code>.
-</details>
 
-<details>
-<summary><b>Does it work without the internet?</b></summary>
-<br>
+### Does it work without the internet?
+
 Yes, once you've downloaded the free AI. Podcast voices, flashcards and everything you've already made work offline too.
-</details>
 
-<details>
-<summary><b>Can I use it on my phone?</b></summary>
-<br>
+### Can I use it on my phone?
+
 Not at the moment. It's for Mac and Windows computers.
-</details>
 
-<details>
-<summary><b>The free AI is slow. What can I do?</b></summary>
-<br>
+### The free AI is slow. What can I do?
+
 It depends on how powerful your computer is. Closing other apps can help. Connecting Claude is faster.
-</details>
 
-<details>
-<summary><b>How do I delete everything?</b></summary>
-<br>
+### How do I delete everything?
+
 In <b>Settings > Delete</b>, press <b>Delete the app and its data</b>. It removes the app and everything it saved, and you choose whether to keep your backups. Do it this way instead of dragging the app to the Trash or uninstalling it, as that leaves your notes on the computer.
-</details>
 
 **Something else, or found a problem?** Email [grsquery@gmail.com](mailto:grsquery@gmail.com).
 
-<details>
-<summary><b>Credits</b></summary>
-<br>
+## Credits
 
 - **Anki** is made by [Ankitects Pty Ltd and contributors](https://apps.ankiweb.net), and the name is their trademark. This app reads and saves Anki's file format using its own code.
 - **The free AI** is [Gemma](https://huggingface.co/unsloth/gemma-4-E2B-it-GGUF) by Google DeepMind, packed by Unsloth and shared under the Apache 2.0 licence.
@@ -538,8 +458,6 @@ In <b>Settings > Delete</b>, press <b>Delete the app and its data</b>. It remove
 - **FSRS**, the spaced repetition formula, is by [Open Spaced Repetition](https://github.com/open-spaced-repetition). The app uses its own code for it.
 
 The rest are listed in [credits and licences](CREDITS.md).
-
-</details>
 
 ---
 
