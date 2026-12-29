@@ -326,7 +326,9 @@ A short tour shows you around when you start, and you can replay it from Setting
 
 **4 quick steps, once only.**
 
-The first time, your Mac will say it couldn't check the app. That's because **Apple hasn't checked it**. Only carry on if you downloaded it from this page and you're happy to trust it.
+**Why your Mac blocks it the first time:** Apple only checks apps from developers who pay it [99 US dollars a year](https://developer.apple.com/programs/enroll/). This is a free app and that fee hasn't been paid, so **Apple hasn't checked it**. Your Mac shows the same warning for any downloaded app Apple hasn't checked, and it doesn't mean something harmful was found.
+
+Only carry on if you downloaded it from this page and you're happy to trust it.
 
 **1. Open the file you downloaded and drag Revision Sandbox onto Applications.**
 
@@ -347,10 +349,6 @@ That's it. From then on, it opens like any other app.
 #### Can't see Open Anyway?
 
 It's only there for about an hour after you try to open the app, so do step 2 again. A work or university Mac may not allow it. [Apple's own guide](https://support.apple.com/guide/mac-help/open-an-app-by-overriding-security-settings-mh40617/mac) covers the same steps.
-
-#### Why does my Mac show this warning?
-
-Apple checks apps for known malware when the developer is in its paid programme, which costs [99 US dollars a year](https://developer.apple.com/programs/enroll/). This is a free app and that fee hasn't been paid, so **Apple hasn't checked it**. Your Mac shows this warning for any downloaded app Apple hasn't checked. It doesn't mean something harmful was found.
 
 ### Open it on Windows
 
