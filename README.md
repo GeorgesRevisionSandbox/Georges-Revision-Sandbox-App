@@ -28,18 +28,65 @@ Free for Mac and Windows. No account, and your work stays on your own computer.
 
 | | |
 |---|---|
+| 🎨 **[Your style](#make-it-your-own)** | Your own app name, theme and icon |
+| 🌳 **[Trees](#grow-a-tree-every-day)** | Grow a tree every day you revise, with 100 to find |
 | 📚 **[Lectures](#lectures)** | Turn slides, PDFs and notes into summaries, full notes and flashcards |
 | 🎧 **[Podcasts](#podcasts)** | Two hosts talk you through a lecture, and you can stop them to ask a question |
-| 🃏 **[Flashcards](#my-flashy)** | Study cards that come back just before you'd forget them |
 | 💬 **[Ask and search](#ask-and-search)** | Get answers from your own lectures, or find a word in all of them |
+| 🃏 **[Flashcards](#my-flashy)** | Study cards that come back just before you'd forget them |
 | 🪟 **[Split screen](#split-screen-and-windows)** | Keep your notes, flashcards and PDF open side by side |
 | 🌿 **[Link Tree](#link-tree)** | See which topics connect your lectures |
-| 🌳 **[Trees](#grow-a-tree-every-day)** | Grow a tree every day you revise, with 100 to find |
-| 🎨 **[Your style](#make-it-your-own)** | Your own app name, theme and icon |
 
 **Need help?** [Install](#install) · [Choosing an AI](#choosing-an-ai) · [Privacy](#privacy) · [Backups](#backups-and-new-computers) · [Questions](#questions)
 
 <br>
+
+## Make it your own
+
+Call the app whatever you like. Type a name in **Settings > App name** and the title is redrawn in leafy letters. Then pick one of 13 themes, in light or dark, from soft pastels to sleek ones like Ink, Midnight, Neon and Noir gold.
+
+<img src="images/own.webp" width="820" alt="Four versions of the home page, named Sam's Study Den, Finals HQ, Med School Mode and Night Owl Notes, each in a different theme">
+
+**Pick your app icon** in **Settings > App icon**. Choose from the set, or use a picture of your own.
+
+<img src="images/icons.webp" width="640" alt="Ten app icons to choose from, with trees and leaves growing out of open books in different colours">
+
+On Windows, your shortcuts change too. On a Mac, your icon shows in the Dock while the app is open.
+
+You can also change the text size, and [how your flashcards are spaced](#spaced-repetition).
+
+A short tour shows you around when you start, and you can replay it from Settings.
+
+<br>
+
+<p align="right"><a href="#what-it-does">↑ Back to the list</a></p>
+
+## Grow a tree every day
+
+You plant one seed a day. Reading, flashcards, podcasts and questions earn **dewdrops**, and 100 dewdrops grow a full tree. Each finished tree gives you a gift with new seeds.
+
+Every tree has its own **tree buddy**, who keeps you company at the top of each page.
+
+<img src="images/buddies.webp" width="820" alt="Four legendary trees with their matching buddies: Rainbow Gum, Starlight, Candyfloss and Wisdom">
+
+There are **100 trees** to find, from common ones like Oak and Maple to legendary ones like these.
+
+<img src="images/trees.webp" width="820" alt="Twelve trees with their named buddies, including Phoenix, Galaxy, Crystal, Unicorn, Aurora, Toadstool and Giant Sunflower">
+
+Seeds come in four rarities: **Common**, **Uncommon**, **Rare** and **Legendary**. Each one opens differently, and the rarer the seed, the bigger the show.
+
+<img src="images/gift.webp" width="640" alt="Opening a legendary seed, with golden rays, fireworks and the Starlight Tree on a glowing card">
+
+<img src="images/seeds-forest.webp" width="820" alt="Left: The seed bag, showing the seeds found so far. Right: A calendar with a tree on each day of revision">
+
+<table><tr>
+<td width="410" valign="top"><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
+<td width="410" valign="top"><b>Your forest.</b> A calendar of the trees you've grown.</td>
+</tr></table>
+
+<br>
+
+<p align="right"><a href="#what-it-does">↑ Back to the list</a></p>
 
 ## Lectures
 
@@ -158,51 +205,6 @@ The app keeps track of three things for every card: how likely you are to rememb
 
 It uses [FSRS](https://github.com/open-spaced-repetition/awesome-fsrs/wiki/ABC-of-FSRS), a free, open formula built from research into how people forget. It also learns from you: after 30 answers on later days, it starts to stretch or shorten the gaps to match your own memory.
 
-### Make your own cards
-
-| Type | What it does |
-|---|---|
-| **Basic** | A question on the front and an answer on the back, or just a front if it only gives information |
-| **Basic (and reversed card)** | Makes a second card with the sides swapped |
-| **Cloze** | Hides words in a sentence for you to fill in |
-| **Image Occlusion** | Covers the labels on a picture for you to name |
-
-<img src="images/occlusion-both.webp" width="820" alt="Left: Covering the labels on a diagram of a tooth. Right: The question, with a label hidden, and the answer, showing Dentine">
-
-<table><tr>
-<td width="410" valign="top"><b>Cover the labels.</b> Drag boxes over a diagram.</td>
-<td width="410" valign="top"><b>Test yourself.</b> Each box becomes a card.</td>
-</tr></table>
-
-<img src="images/add.webp" width="820" alt="Making a cloze card by hiding words in a sentence">
-
-### Anki decks
-
-**Bring them in** with their pictures, deck layout and progress, and check them before they're added. **Send them out** again as an Anki file, with or without your progress.
-
-#### Importing from Anki
-
-Already have decks in Anki? Import them with their pictures and deck layout, and check them before they're added. If a card is the wrong way round, turn it over. If you already have a deck with the same name, you can rename the new one or add the cards to the deck you have.
-
-<img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
-
-If the file has progress in it, you can carry on from there or start fresh. You can also keep its formula or use your own.
-
-#### Exporting to Anki
-
-**More > Export to Anki** saves a deck, or all of them, as an Anki file. You make two choices:
-
-| | Keep | Or not |
-|---|---|---|
-| **Progress** | Ratings, due dates, flags and suspended cards go too, so you can carry on where you left off | **Start fresh** makes every card new, which is best for sharing |
-| **Formula** | Your spacing settings go too. An exam date is only included if you keep your progress | **Reset it** and the cards use whatever is set where they're opened |
-
-They work in any mix, so you can have fresh cards with the same formula. The file opens in this app and in Anki. If you bring back a deck you already have, its cards aren't doubled up, and their progress is updated if the file's is newer.
-
-In Anki, tick the option to import learning progress to keep it. To use the formula there, import the deck presets too and turn on FSRS in the deck options.
-
-<img src="images/export.webp" width="820" alt="Exporting a deck, with a choice to keep or reset your progress and your formula">
-
 ### Keep it tidy
 
 Drag decks where you want them, drop one onto another to put it inside, and press **Undo** if you change your mind.
@@ -224,6 +226,45 @@ Changed your mind? Press **Undo**. It takes back moves, resets, imports and dele
 Press **Reset** to make a deck's cards new again. Flags and suspended cards stay as they are, and you can undo it.
 
 <img src="images/waiting.webp" width="820" alt="Waiting cards, listed by deck with the number waiting and a Reset button beside each">
+
+### Make your own cards
+
+| Type | What it does |
+|---|---|
+| **Basic** | A question on the front and an answer on the back, or just a front if it only gives information |
+| **Basic (and reversed card)** | Makes a second card with the sides swapped |
+| **Cloze** | Hides words in a sentence for you to fill in |
+| **Image Occlusion** | Covers the labels on a picture for you to name |
+
+<img src="images/occlusion-both.webp" width="820" alt="Left: Covering the labels on a diagram of a tooth. Right: The question, with a label hidden, and the answer, showing Dentine">
+
+<table><tr>
+<td width="410" valign="top"><b>Cover the labels.</b> Drag boxes over a diagram.</td>
+<td width="410" valign="top"><b>Test yourself.</b> Each box becomes a card.</td>
+</tr></table>
+
+<img src="images/add.webp" width="820" alt="Making a cloze card by hiding words in a sentence">
+
+### Import and export
+
+**Bring in decks you already have.** Import an Anki file with its pictures and deck layout, and check the cards before they're added. If a card is the wrong way round, turn it over. If you already have a deck with the same name, you can rename the new one or add the cards to the deck you have.
+
+<img src="images/import.webp" width="820" alt="Checking imported cards before adding them, with a button to turn each one over">
+
+If the file has progress in it, you can carry on from there or start fresh. You can also keep its formula or use your own.
+
+**Take your decks with you.** Export one deck, or all of them, from the **More** menu. You make two choices:
+
+| | Keep | Or not |
+|---|---|---|
+| **Progress** | Ratings, due dates, flags and suspended cards go too, so you can carry on where you left off | **Start fresh** makes every card new, which is best for sharing |
+| **Formula** | Your spacing settings go too. An exam date is only included if you keep your progress | **Reset it** and the cards use whatever is set where they're opened |
+
+They work in any mix, so you can have fresh cards with the same formula. If you bring back a deck you already have, its cards aren't doubled up, and their progress is updated if the file's is newer.
+
+Opening the file in another flashcard app? Tick its option to import learning progress to keep it. To use the formula there, import the deck presets too and turn on FSRS in the deck options.
+
+<img src="images/export.webp" width="820" alt="Exporting a deck, with a choice to keep or reset your progress and your formula">
 
 <br>
 
@@ -263,53 +304,6 @@ Exam questions rarely stick to one lecture. Link Tree finds the topics that come
 You choose which lectures go in, and you can make as many trees as you like, such as one for each module.
 
 <img src="images/links-new.webp" width="820" alt="Making a new Link Tree by ticking the lectures to link together">
-
-<br>
-
-<p align="right"><a href="#what-it-does">↑ Back to the list</a></p>
-
-## Grow a tree every day
-
-You plant one seed a day. Reading, flashcards, podcasts and questions earn **dewdrops**, and 100 dewdrops grow a full tree. Each finished tree gives you a gift with new seeds.
-
-Every tree has its own **tree buddy**, who keeps you company at the top of each page.
-
-<img src="images/buddies.webp" width="820" alt="Four legendary trees with their matching buddies: Rainbow Gum, Starlight, Candyfloss and Wisdom">
-
-There are **100 trees** to find, from common ones like Oak and Maple to legendary ones like these.
-
-<img src="images/trees.webp" width="820" alt="Twelve trees with their named buddies, including Phoenix, Galaxy, Crystal, Unicorn, Aurora, Toadstool and Giant Sunflower">
-
-Seeds come in four rarities: **Common**, **Uncommon**, **Rare** and **Legendary**. Each one opens differently, and the rarer the seed, the bigger the show.
-
-<img src="images/gift.webp" width="640" alt="Opening a legendary seed, with golden rays, fireworks and the Starlight Tree on a glowing card">
-
-<img src="images/seeds-forest.webp" width="820" alt="Left: The seed bag, showing the seeds found so far. Right: A calendar with a tree on each day of revision">
-
-<table><tr>
-<td width="410" valign="top"><b>Your seeds.</b> See what you've found, and choose what to plant next.</td>
-<td width="410" valign="top"><b>Your forest.</b> A calendar of the trees you've grown.</td>
-</tr></table>
-
-<br>
-
-<p align="right"><a href="#what-it-does">↑ Back to the list</a></p>
-
-## Make it your own
-
-Call the app whatever you like. Type a name in **Settings > App name** and the title is redrawn in leafy letters. Then pick one of 13 themes, in light or dark, from soft pastels to sleek ones like Ink, Midnight, Neon and Noir gold.
-
-<img src="images/own.webp" width="820" alt="Four versions of the home page, named Sam's Study Den, Finals HQ, Med School Mode and Night Owl Notes, each in a different theme">
-
-**Pick your app icon** in **Settings > App icon**. Choose from the set, or use a picture of your own.
-
-<img src="images/icons.webp" width="640" alt="Ten app icons to choose from, with trees and leaves growing out of open books in different colours">
-
-On Windows, your shortcuts change too. On a Mac, your icon shows in the Dock while the app is open.
-
-You can also change the text size, and [how your flashcards are spaced](#spaced-repetition).
-
-A short tour shows you around when you start, and you can replay it from Settings.
 
 <br>
 
@@ -419,31 +413,43 @@ The same file works on Mac and Windows, and includes your PDFs. You can lock it 
 
 ## Questions
 
-### Is it really free?
-
+<details>
+<summary><b>Is it really free?</b></summary>
+<br>
 Yes. The app and the free AI cost nothing. If you connect Claude, it uses your own Claude plan or API key.
+</details>
 
-### Is it safe to download?
-
+<details>
+<summary><b>Is it safe to download?</b></summary>
+<br>
 The app is scanned for viruses with Microsoft Defender and ClamAV whenever the program itself changes. Smaller updates only change its screens. The warning you see the first time is because the app isn't registered with Apple or Microsoft. Only download it from this page.
 <br><br>
 To check your download is the real one, compare its SHA-256 with the one shown beside it on the <a href="https://github.com/GeorgesRevisionSandbox/Georges-Revision-Sandbox-App/releases/latest">release page</a>. On a Mac, type <code>shasum -a 256</code> and a space in Terminal, then drag the file in. On Windows, use <code>certutil -hashfile</code>, then the file, then <code>SHA256</code>.
+</details>
 
-### Does it work without the internet?
-
+<details>
+<summary><b>Does it work without the internet?</b></summary>
+<br>
 Yes, once you've downloaded the free AI. Podcast voices, flashcards and everything you've already made work offline too.
+</details>
 
-### Can I use it on my phone?
-
+<details>
+<summary><b>Can I use it on my phone?</b></summary>
+<br>
 Not at the moment. It's for Mac and Windows computers.
+</details>
 
-### The free AI is slow. What can I do?
-
+<details>
+<summary><b>The free AI is slow. What can I do?</b></summary>
+<br>
 It depends on how powerful your computer is. Closing other apps can help. Connecting Claude is faster.
+</details>
 
-### How do I delete everything?
-
+<details>
+<summary><b>How do I delete everything?</b></summary>
+<br>
 In <b>Settings > Delete</b>, press <b>Delete the app and its data</b>. It removes the app and everything it saved, and you choose whether to keep your backups. Do it this way instead of dragging the app to the Trash or uninstalling it, as that leaves your notes on the computer.
+</details>
 
 **Something else, or found a problem?** Email [grsquery@gmail.com](mailto:grsquery@gmail.com).
 
